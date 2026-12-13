@@ -317,7 +317,7 @@ footer p{margin:10px 0 0}
     <article class="game" id="third" aria-labelledby="tkw-h">
       <div class="banner">
         <img src="img/tkw-base.webp" width="1280" height="720" loading="lazy" decoding="async" alt="제 3차 한국전쟁 게임 화면: 밤의 북한 기지와 헬기, 탐조등" data-ta="alt:tkwArtAlt" style="object-position:50% 55%">
-        <div class="badges"><span class="badge new" data-t="newGame">새 게임</span><span class="badge" id="tkw-ver">버전 0.1</span></div>
+        <div class="badges"><span class="badge new" data-t="newGame">새 게임</span><span class="badge" id="tkw-ver">버전 1.00</span></div>
         <div class="cap">
           <span class="num">III</span>
           <h2 id="tkw-h">THIRD KOREAN WARS</h2>
@@ -660,7 +660,7 @@ footer p{margin:10px 0 0}
   const SKW_STATIC = { tag: 'desktop-v2.12.2', ver: '1.12', size: { win: 104630195, winzip: 143593485, macarm: 115529032, macintel: 122673283, appimage: 125425789, targz: 119879970, apk: 5340157, ipa: 2180726 } };
   const GAMES = {
     skw: { prefix: 'Second Korean Wars', file: 'SecondKoreanWars', ver: SKW_STATIC.ver, state: 'loading', assets: {} },
-    tkw: { prefix: 'Third Korean Wars', file: 'ThirdKoreanWars', ver: '0.1', state: 'loading', assets: {} }
+    tkw: { prefix: 'Third Korean Wars', file: 'ThirdKoreanWars', ver: '1.00', state: 'loading', assets: {} }
   };
   for (const p of PLAT) GAMES.skw.assets[p.k] = { url: DL + SKW_STATIC.tag + '/SecondKoreanWars' + p.f, size: SKW_STATIC.size[p.k], ver: SKW_STATIC.ver, name: 'SecondKoreanWars' + p.f };
 
